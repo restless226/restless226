@@ -2,11 +2,11 @@
 
 ## 🙋‍♂️ About Me
 
-- 💻 **Software Engineer II at [Reputation](https://www.reputation.com/)** | Ex-Associate Software Engineer at Berkadia.
-- 🚀 Full Stack Developer with **3.5 years of experience** building scalable, real-time, enterprise-grade SaaS applications.
-- ⚡ Experienced in developing end-to-end applications using **React.js, Node.js, JavaScript, TypeScript, Go, and Microservices**.
-- 🏗️ Interested in distributed systems, event-driven architectures, microfrontends, system design, and performance optimisation.
-- 🤖 Working with Generative AI features and AI-assisted development workflows.
+- 💻 **Software Engineer II at [Reputation](https://www.reputation.com/)** | Ex-Berkadia.
+- 🚀 Full Stack Developer with **4 years of experience** building scalable, enterprise-grade SaaS applications.
+- ⚡ Experienced in end-to-end development using **React.js, Node.js, JavaScript, TypeScript, and Go.**.
+- 🏗️ Experienced in System Design, Distributed Systems, Microservices, Event-Driven Architecture, and performance optimisation.
+- 🤖 Working with **Generative AI, LLMs, RAG, AI Agents**, and AI-powered product features.
 - 🧠 Passionate about Data Structures & Algorithms and solving real-world engineering problems.
 - 📫 Reach me at **[rapendse2002@gmail.com](mailto:rapendse2002@gmail.com)**.
 
@@ -51,6 +51,7 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
 ### ⚡ Cloud & DevOps
 
@@ -58,7 +59,6 @@
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
@@ -73,12 +73,17 @@
 
 ![Amazon S3](https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
 ![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
+![Amazon SNS](https://img.shields.io/badge/Amazon_SNS-FF9900?style=for-the-badge)
+![Amazon SQS](https://img.shields.io/badge/Amazon_SQS-FF9900?style=for-the-badge)
 ![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-3C3C3D?style=for-the-badge&logo=oauth&logoColor=white)
 
-### ⚡ AI-Assisted Development
+### ⚡ AI & Generative AI
 
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI_Agents-4285F4?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-764ABC?style=for-the-badge)
 ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
-![GSD](https://img.shields.io/badge/GSD-444444?style=for-the-badge)
 ![Spec-Driven Development](https://img.shields.io/badge/Spec--Driven_Development-6A5ACD?style=for-the-badge)
 
 ### ⚡ Architecture & Engineering Practices
